@@ -1,0 +1,36 @@
+# ── ROS2 / colcon build artefacts ─────────────────────────────────────────── #
+build/
+install/
+log/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Python ─────────────────────────────────────────────────────────────────── #
+.Python
+*.py[cod]
+*$py.class
+dist/
+*.egg
+.eggs/
+*.so
+*.dylib
+.env
+.venv
+env/
+venv/
+
+# ── IDEs ───────────────────────────────────────────────────────────────────── #
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Test / coverage ────────────────────────────────────────────────────────── #
+.pytest_cache/
+.coverage
+htmlcov/
